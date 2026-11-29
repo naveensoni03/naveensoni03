@@ -1,5 +1,3 @@
-update this more beutiful and animated this 
-
 <!-- ═══════════════════ ANIMATED CYBER-GRID HERO ═══════════════════ -->
 
 <div align="center">
