@@ -35,33 +35,14 @@
 
 ## 01 — Engineering Overview
 
-I am a **Full-Stack Software Engineer & AI Automation Engineer** based in **Jaipur, India**, focused on building production-grade SaaS platforms, mobile apps, enterprise ERP workflows, and agentic AI systems.
+I am a **Full-Stack Software Engineer & AI Automation Engineer** based in **Jaipur, Rajasthan, India**, focused on building production-grade SaaS platforms, mobile apps, enterprise ERP workflows, and agentic AI systems.
 
-```python
-from dataclasses import dataclass, field
+- **Current Focus:** Multi-portal SaaS architecture, Agentic AI workflows (`LangGraph`, `RAG`), and `Frappe/ERPNext` automation
+- **Core Stack:** `Python`, `Django`, `DRF`, `FastAPI`, `React`, `React Native (Expo)`, `MySQL`
+- **What I Build:** Scalable REST APIs, real-time web/mobile applications, and intelligent business automation pipelines
+- **Open To:** Full-time software engineering roles, AI automation projects, and technical collaborations
 
-
-@dataclass(frozen=True)
-class NaveenSoni:
-    role: str = "Full-Stack Software Engineer & AI Automation Engineer"
-    location: str = "Jaipur, Rajasthan, India"
-    stack: dict[str, list[str]] = field(default_factory=lambda: {
-        "backend":    ["Python", "Django", "DRF", "FastAPI", "Flask", "Celery"],
-        "frontend":   ["React", "React Native", "Expo", "TypeScript"],
-        "ai_agents":  ["LangGraph", "LangChain", "RAG", "LLMs", "YOLOv8", "OpenCV"],
-        "enterprise": ["Frappe", "ERPNext", "Razorpay"],
-        "data_infra": ["MySQL", "PostgreSQL", "Redis", "Render", "Vercel", "Linux"],
-    })
-    focus: tuple[str, ...] = (
-        "Multi-Portal SaaS Architecture",
-        "Agentic AI & Tool-Calling Workflows",
-        "Enterprise ERP Automation",
-        "Scalable REST & Real-Time Systems",
-    )
-
-    def principle(self) -> str:
-        return "Ship clean architecture. Automate the repetitive. Measure real impact."
-```
+> *Ship clean architecture. Automate the repetitive. Measure real impact.*
 
 ---
 
